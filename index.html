@@ -14,7 +14,7 @@
 		</h1>
 
 		<p>
-			<strong>Your Name</strong> — <em>Your MIT Email Address</em>
+			<strong>Sri Saraf</strong> — <em>srisar@mit.edu</em>
 		</p>
 	</header>
 
@@ -22,36 +22,36 @@
 		<section>
 			<h2>Reading & Critique</h2>
 
-			<figure>
-				<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
-			</figure>
+<figure>
+	<img src="https://vis-society.github.io/assets/imgs/covid-spiral.png" alt="" />
+</figure>
 
-			<p>
-				Insights about the data/visualization:
-			</p>
+<p>
+	Insights about the data/visualization:
+	<ul>
+		<li>The spiral layout shows a clear seasonal rhythm: each winter pushes outward into a major surge, especially in late December and January</li>
+		<li>2021 expands farther out, reflecting larger and more sustained waves, particularly in its winter season</li>
+		<li>Early 2022 produces the most dramatic outward spike on the entire chart, with an extreme peak that visually stands apart from every other point</li>
+		<li>Summer months consistently dip inward around July, forming recurring troughs across all three years</li>
+		<li>The increasing radius from 2020 → 2021 → 2022 highlights a year-over-year escalation in peak case numbers</li>
+	</ul>
+</p>
 
-			<ul>
-				<li>INSIGHT 1</li>
-				<li>INSIGHT 2</li>
-				<li>INSIGHT 3</li>
-			</ul>
-
-			<p>
-				Design Critique:
-			</p>
-
-			<p>
-				DESCRIBE YOUR CRITIQUE IN 1-2 PARAGRAPHS.
-			</p>
+<p>
+	Design Critique:
+	
+</p>
+<p>The spiral format works well for showing how COVID case counts grew over time and how the pattern repeated seasonally. The outward expansion makes the progression from 2020 to 2022 very clear, and it highlights how dramatically the 2022 winter surge exceeded previous peaks. The shaded area communicates intensity without overwhelming the structure, and the month labels around the perimeter give the reader a stable reference point. Overall, the visualization is engaging and immediately communicates the idea of cycles that intensify over time.</p>
+<p>There are also parts of the design that introduce some friction. The spiral format requires the reader to pause and figure out where the timeline begins and how it moves, which slows down initial interpretation. The inner rings get visually dense, so early 2020 data is harder to see, and the varying radius makes precise comparisons between years less straightforward. These are understandable trade-offs since the visualization prioritizes communicating the overall shape and escalation of the pandemic rather than exact numeric detail. With a slightly clearer entry point or scale cue, the design would be more accessible for a general audience, but it already succeeds at presenting the main story in a memorable and compelling way.</p>
 		</section>
 
 		<section>
 			<h2>Visualization Sketches</h2>
 
       <figure>
-				<img src="IMAGE_FILENAME" alt="" />
+				<img src="images/sketch1.png" alt="" />
 				<figcaption>
-          BRIEF CAPTION HERE.
+					Line chart of the 7-day rolling average of new U.S. COVID-19 cases
 				</figcaption>
 			</figure>
 
@@ -60,15 +60,16 @@
 			</p>
 
 			<ul>
-				<li>RATIONALE 1</li>
-				<li>RATIONALE 2</li>
-				<li>RATIONALE 3</li>
+				<li>A standard x/y axis makes it easy to compare wave heights directly, which the spiral's radial encoding makes hard</li>
+				<li>Left-to-right time is immediately intuitive, so there is no explanation needed to start reading</li>
+				<li>The continuous line preserves the shape of each wave so readers can see how fast Omicron rose and fell, not just that it peaked high</li>
+				<li>The downside is that year-over-year seasonal patterns are harder to see</li>
 			</ul>
 
 			<figure>
-				<img src="IMAGE_FILENAME" alt="" />
+				<img src="images/sketch2.png" alt="" />
 				<figcaption>
-          BRIEF CAPTION HERE.
+					Calendar heatmap of average daily new U.S. COVID-19 cases per month (2020–2022)
 				</figcaption>
 			</figure>
 
@@ -77,15 +78,17 @@
 			</p>
 
 			<ul>
-				<li>RATIONALE 1</li>
-				<li>RATIONALE 2</li>
-				<li>RATIONALE 3</li>
+				<li>The year by month grid makes it easy to compare the same month across years</li>
+				<li>Circle size and color together let the worst months stand out at a glance without needing to read every number</li>
+				<li>The grid structure preserves the seasonal rhythm that the spiral communicated well through its circular form</li>
+				<li>Monthly averages understate peaks though, Omicron's average was ~656K but the real peak was ~807K. This sketch unintentionally undersells how extreme it was</li>
+				
 			</ul>
 
 			<figure>
-				<img src="IMAGE_FILENAME" alt="" />
+				<img src="images/sketch3.png" alt="" />
 				<figcaption>
-          BRIEF CAPTION HERE.
+					Bar chart of the monthly peak 7-day average of new U.S. COVID-19 cases (Mar 2020 – Feb 2022)
 				</figcaption>
 			</figure>
 
@@ -94,9 +97,9 @@
 			</p>
 
 			<ul>
-				<li>RATIONALE 1</li>
-				<li>RATIONALE 2</li>
-				<li>RATIONALE 3</li>
+				<li>Using monthly peaks instead of averages fixes Sketch 2's problem of varying representation of averages</li>
+				<li>Bars are easy to read due to the shared baseline, simple height comparison, so there is no learning curve for a general audience</li>
+				<li>The main issue here is the bars have no space in between them, so it looks a lot like a sea of red. It could reduce mental load to separate them</li>
 			</ul>
 		</section>
 
@@ -104,9 +107,9 @@
 			<h2>Final Visualization Design</h2>
       
 			<figure>
-				<img src="IMAGE_FILENAME" alt="" />
+				<img src="images/final.png" alt="" />
 				<figcaption>
-          BRIEF CAPTION HERE.
+					Final design: area chart of U.S. COVID-19 daily new cases (7-day moving average, in thousands), March 2020 – February 2022
 				</figcaption>
 			</figure>
 
@@ -115,15 +118,7 @@
 		<section>
 			<h2>Final Writeup</h2>
 
-			<p>
-        DESCRIBE YOUR RATIONALE TO JUSTIFY THE DECISIONS FOR YOUR FINAL DESIGN.
-				WHAT ARE YOU TRYING TO CONVEY, AND HOW DOES YOUR DESIGN FACILITATE THIS?
-      </p>
-
-			<p>
-        REFLECT ON HOW YOUR FINAL DESIGN DOES OR DOES NOT ADDRESS YOUR ORIGINAL CRITIQUE.
-				WHAT TENSIONS OR TRADEOFFS DID YOU ENCOUNTER? WHAT DID NOT WORK OUT AS ANTICIPATED?
-      </p>
+			<p> The central message I wanted to communicate is that Omicron was not just another wave. It was fundamentally different in scale from everything before it. The final design uses a linear y-axis so the heights of the waves are directly comparable, which resolves one of the spiral’s main issues where magnitude depended on radial distance. Using an area fill makes the weight of each wave feel present rather than just showing a thin peak. The Omicron spike is so extreme relative to the earlier waves that it is immediately recognizable, and labeling it felt unnecessary. I also matched the time window of March 2020 through February 2022 so Omicron remains the natural endpoint of the story. </p> <p> My main critiques of the original design were the weak encoding of magnitude through radius, the lack of a clear scale, the way earlier years became hard to see because of overlapping rings, and the ambiguity around where the viewer should begin reading. The final chart addresses these through a stronger perceptual channel for magnitude, explicit tick labels, a shared baseline for all years, and a left-to-right reading path that requires no interpretation. The one element that remains difficult to reproduce is the emotional effect of the spiral. The outward burst of Omicron feels more dramatic than a single spike on a standard plot. Removing annotations follows the same logic. It reduces guidance but creates a cleaner presentation that lets the data shape the narrative. Working through the sketches also surfaced a data issue. The heatmap version used monthly averages, which placed Omicron around 656K rather than its true peak near 807K. That difference weakened the story, so I shifted the final chart to daily resolution. It was a useful reminder that aggregation choices directly influence what a visualization can say. </p>
 		</section>
 	</main>
 </body>
